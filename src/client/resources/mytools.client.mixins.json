@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "dev.mytools.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"FishingHookAccessor",
+		"LocalPlayerMixin",
+		"ServerboundMovePlayerPacketAccessor",
+		"ClientCommonPacketListenerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

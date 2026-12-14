@@ -1,0 +1,27 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "mytools:comfortaa.ttf",
+      "size": 10.0,
+      "oversample": 4.0
+    },
+    {
+      "type": "ttf",
+      "file": "mytools:ui.ttf",
+      "size": 10.0,
+      "oversample": 4.0
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:include/default",
+      "filter": {
+        "uniform": false
+      }
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:include/unifont"
+    }
+  ]
+}
